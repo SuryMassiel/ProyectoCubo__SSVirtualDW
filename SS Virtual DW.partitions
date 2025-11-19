@@ -1,0 +1,125 @@
+﻿<Cube xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="b05385ad-d4ef-4c66-a3df-f9a8923bb144" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>SS Virtual DW</ID>
+  <MeasureGroups>
+    <MeasureGroup>
+      <ID>Dim Estado Cita</ID>
+      <Partitions>
+        <Partition dwd:design-time-name="fc06ed32-8163-46d1-9c76-ad8a360d5b62">
+          <ID>Dim Estado Cita</ID>
+          <Name>Dim Estado Cita</Name>
+          <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+          <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+          <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+          <State>Unprocessed</State>
+          <Source xsi:type="DsvTableBinding" dwd:design-time-name="24e1ea78-7469-4ffd-a757-37deb7fd502f">
+            <DataSourceViewID>SS Virtual DW</DataSourceViewID>
+            <TableID>dbo_Dim_EstadoCita</TableID>
+          </Source>
+          <StorageMode>Molap</StorageMode>
+          <CurrentStorageMode>Molap</CurrentStorageMode>
+          <ProcessingMode>Regular</ProcessingMode>
+        </Partition>
+      </Partitions>
+    </MeasureGroup>
+    <MeasureGroup>
+      <ID>Dim Paciente</ID>
+      <Partitions>
+        <Partition dwd:design-time-name="01b59473-c37b-4be6-b957-f6c16345219e">
+          <ID>Dim Paciente</ID>
+          <Name>Dim Paciente</Name>
+          <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+          <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+          <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+          <State>Unprocessed</State>
+          <Source xsi:type="DsvTableBinding" dwd:design-time-name="b08d1a83-4b58-4f49-858a-9b2bee3b04cd">
+            <DataSourceViewID>SS Virtual DW</DataSourceViewID>
+            <TableID>dbo_Dim_Paciente</TableID>
+          </Source>
+          <StorageMode>Molap</StorageMode>
+          <CurrentStorageMode>Molap</CurrentStorageMode>
+          <ProcessingMode>Regular</ProcessingMode>
+        </Partition>
+      </Partitions>
+    </MeasureGroup>
+    <MeasureGroup>
+      <ID>Dim Personal Medico</ID>
+      <Partitions>
+        <Partition dwd:design-time-name="e2fa86ab-7b49-424e-8576-b7fbbc085156">
+          <ID>Dim Personal Medico</ID>
+          <Name>Dim Personal Medico</Name>
+          <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+          <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+          <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+          <State>Unprocessed</State>
+          <Source xsi:type="DsvTableBinding" dwd:design-time-name="af97d434-d0dd-47a1-af73-bc97f677904e">
+            <DataSourceViewID>SS Virtual DW</DataSourceViewID>
+            <TableID>dbo_Dim_PersonalMedico</TableID>
+          </Source>
+          <StorageMode>Molap</StorageMode>
+          <CurrentStorageMode>Molap</CurrentStorageMode>
+          <ProcessingMode>Regular</ProcessingMode>
+        </Partition>
+      </Partitions>
+    </MeasureGroup>
+    <MeasureGroup>
+      <ID>Dim Razon</ID>
+      <Partitions>
+        <Partition dwd:design-time-name="d5f6683a-d036-423f-b40a-726db05f6853">
+          <ID>Dim Razon</ID>
+          <Name>Dim Razon</Name>
+          <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+          <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+          <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+          <State>Unprocessed</State>
+          <Source xsi:type="DsvTableBinding" dwd:design-time-name="1d5d47d1-7d97-45b5-8660-895c3d4e4901">
+            <DataSourceViewID>SS Virtual DW</DataSourceViewID>
+            <TableID>dbo_Dim_Razon</TableID>
+          </Source>
+          <StorageMode>Molap</StorageMode>
+          <CurrentStorageMode>Molap</CurrentStorageMode>
+          <ProcessingMode>Regular</ProcessingMode>
+        </Partition>
+      </Partitions>
+    </MeasureGroup>
+    <MeasureGroup>
+      <ID>Dim Tiempo</ID>
+      <Partitions>
+        <Partition dwd:design-time-name="f7f831e6-0d07-4222-9816-0c0e4f688045">
+          <ID>Dim Tiempo</ID>
+          <Name>Dim Tiempo</Name>
+          <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+          <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+          <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+          <State>Unprocessed</State>
+          <Source xsi:type="DsvTableBinding" dwd:design-time-name="844f4c93-b918-4d0c-a2d9-2105258ed3e9">
+            <DataSourceViewID>SS Virtual DW</DataSourceViewID>
+            <TableID>dbo_Dim_Tiempo</TableID>
+          </Source>
+          <StorageMode>Molap</StorageMode>
+          <CurrentStorageMode>Molap</CurrentStorageMode>
+          <ProcessingMode>Regular</ProcessingMode>
+        </Partition>
+      </Partitions>
+    </MeasureGroup>
+    <MeasureGroup>
+      <ID>Fact Cita Pediatrica</ID>
+      <Partitions>
+        <Partition dwd:design-time-name="3dfb835b-1cc0-4ece-8871-4360a01edbdc">
+          <ID>Fact Cita Pediatrica</ID>
+          <Name>Fact Cita Pediatrica</Name>
+          <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+          <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+          <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+          <State>Unprocessed</State>
+          <Source xsi:type="DsvTableBinding" dwd:design-time-name="a7d3c7f1-bf11-444f-8998-0e77bcf7a2a4">
+            <DataSourceViewID>SS Virtual DW</DataSourceViewID>
+            <TableID>dbo_Fact_CitaPediatrica</TableID>
+          </Source>
+          <StorageMode>Molap</StorageMode>
+          <CurrentStorageMode>Molap</CurrentStorageMode>
+          <ProcessingMode>Regular</ProcessingMode>
+        </Partition>
+      </Partitions>
+    </MeasureGroup>
+  </MeasureGroups>
+</Cube>

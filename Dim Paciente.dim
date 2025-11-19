@@ -1,0 +1,260 @@
+﻿<Dimension xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="81ddfa3b-9707-4554-b8fe-bee331b1b813" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Dim Paciente</ID>
+  <Name>Dim Paciente</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+      <Value>
+        <dds xmlns="">
+          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="2" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-827" scrolltop="-4224" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="100" x="7020" y="12453" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="0" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+            <font>
+              <ddsxmlobjectstreamwrapper binary="01000000900180380100065461686f6d61" />
+            </font>
+            <mouseicon>
+              <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+            </mouseicon>
+          </diagram>
+          <layoutmanager>
+            <ddsxmlobj />
+          </layoutmanager>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_Paciente" left="20" top="0" logicalid="1" controlid="1" masterid="0" hint1="0" hint2="0" width="5327" height="4004" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000cf140000a40f0000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_Dim_Paciente" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+        </dds>
+      </Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>-827</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>-4224</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>20</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>100</Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Source xsi:type="DataSourceViewBinding" dwd:design-time-name="b86f250f-20c8-4647-9af0-9e5b4d05c653">
+    <DataSourceViewID>SS Virtual DW</DataSourceViewID>
+  </Source>
+  <ErrorConfiguration dwd:design-time-name="e0c2ebc1-432c-40b9-be82-17bcc0260af5">
+    <KeyNotFound>ReportAndStop</KeyNotFound>
+    <KeyDuplicate>ReportAndStop</KeyDuplicate>
+    <NullKeyNotAllowed>ReportAndStop</NullKeyNotAllowed>
+  </ErrorConfiguration>
+  <CurrentStorageMode>Molap</CurrentStorageMode>
+  <Attributes>
+    <Attribute dwd:design-time-name="ca677772-ed81-4112-a2da-9d82dc659ab6">
+      <ID>Paciente Key</ID>
+      <Name>Paciente Key</Name>
+      <Usage>Key</Usage>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="dec5d74c-3c67-4a61-84cf-b827c3ed42cd">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="b387b49f-7678-4735-ad39-9c4b22209480">
+            <TableID>dbo_Dim_Paciente</TableID>
+            <ColumnID>Paciente_key</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <AttributeRelationships>
+        <AttributeRelationship dwd:design-time-name="a8a9116f-9ff0-4670-9f68-47064b6a2286">
+          <AttributeID>Nombre COMPLETO Pacientes</AttributeID>
+          <Name>Nombre COMPLETO Pacientes</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="413c8d1c-0389-48db-a2c3-2f6a7f4b65f2">
+          <AttributeID>Sexo Pacientes</AttributeID>
+          <Name>Sexo Pacientes</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="63e41a44-17de-4453-a46e-46a3837cb6df">
+          <AttributeID>Edad Pacientes</AttributeID>
+          <Name>Edad Pacientes</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="41ad1598-10e6-4e1a-8954-cc7cb7a00e84">
+          <AttributeID>Alergias Pacientes</AttributeID>
+          <Name>Alergias Pacientes</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="62667896-8aea-4f65-9a1e-c2012e7538ea">
+          <AttributeID>Nombre Completo Tutor</AttributeID>
+          <Name>Nombre Completo Tutor</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="3327f7ac-626f-4b37-8ea3-53122082a50b">
+          <AttributeID>Sexo Tutor</AttributeID>
+          <Name>Sexo Tutor</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="b7b97172-60fa-4227-8da0-47c26c78e042">
+          <AttributeID>Edad Tutor</AttributeID>
+          <Name>Edad Tutor</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="25799b38-3c6d-40f0-9566-7b6c8fcce90a">
+          <AttributeID>Ocupacion Tutor</AttributeID>
+          <Name>Ocupacion Tutor</Name>
+        </AttributeRelationship>
+      </AttributeRelationships>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="03140558-1fbd-4037-a0ee-c85721469b57">
+      <ID>Nombre COMPLETO Pacientes</ID>
+      <Name>Nombre COMPLETO Pacientes</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="7a0d8c7c-484a-4a54-85bc-ec40f519c081">
+          <DataType>WChar</DataType>
+          <DataSize>200</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="048f1d42-c4d0-4e07-8bb9-ae5ff53f9f5b">
+            <TableID>dbo_Dim_Paciente</TableID>
+            <ColumnID>Nombre_COMPLETO_Pacientes</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="53f1bd6f-0cd0-44b7-8616-2d97064aa2a3">
+      <ID>Sexo Pacientes</ID>
+      <Name>Sexo Pacientes</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="db20a2cd-12d9-4c1e-928c-4a94e056ab99">
+          <DataType>WChar</DataType>
+          <DataSize>50</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="0e7fd162-9ad2-4a37-af84-2ecb1ac64b80">
+            <TableID>dbo_Dim_Paciente</TableID>
+            <ColumnID>Sexo_Pacientes</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="5e2bc800-59df-4338-bb27-5fbaef2e7a1b">
+      <ID>Edad Pacientes</ID>
+      <Name>Edad Pacientes</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="30bb543a-6c46-4e7f-ba9f-fc9db1c4454a">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="41897091-cfad-49b8-90cf-d959bbb6ffb5">
+            <TableID>dbo_Dim_Paciente</TableID>
+            <ColumnID>Edad_Pacientes</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="f8859849-ba1f-4569-b49e-4c8b59b67246">
+      <ID>Alergias Pacientes</ID>
+      <Name>Alergias Pacientes</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="a5d8ba8b-e047-4114-8367-17295386ba70">
+          <DataType>WChar</DataType>
+          <DataSize>100</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="0a49a0b4-45f1-43de-87a9-6fcb0ee10d63">
+            <TableID>dbo_Dim_Paciente</TableID>
+            <ColumnID>Alergias_Pacientes</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="825ff29b-4cf6-47f3-a10c-956871d1d06a">
+      <ID>Nombre Completo Tutor</ID>
+      <Name>Nombre Completo Tutor</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="acd7630d-7cc5-42c2-9b52-913fcecb635f">
+          <DataType>WChar</DataType>
+          <DataSize>200</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="8bd3efd2-1676-4dd4-8dae-02c17e391620">
+            <TableID>dbo_Dim_Paciente</TableID>
+            <ColumnID>Nombre_Completo_Tutor</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="55031216-528b-4c55-913a-be8824c6dd94">
+      <ID>Sexo Tutor</ID>
+      <Name>Sexo Tutor</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="a3a63564-814b-473e-885c-901d42caf007">
+          <DataType>WChar</DataType>
+          <DataSize>50</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="bba6d04c-3e16-487b-94d6-cfd40606fcf6">
+            <TableID>dbo_Dim_Paciente</TableID>
+            <ColumnID>Sexo_Tutor</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="5afcb7bf-c7cc-4c4d-a361-dcd3e2529a9e">
+      <ID>Edad Tutor</ID>
+      <Name>Edad Tutor</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="449b4924-7922-409e-9c62-157f708c4bbd">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="7076fd7e-4ed0-4695-8768-2baf7474184c">
+            <TableID>dbo_Dim_Paciente</TableID>
+            <ColumnID>Edad_Tutor</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="8970b96a-1a34-4178-85f0-44f91bfca82d">
+      <ID>Ocupacion Tutor</ID>
+      <Name>Ocupacion Tutor</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="79967fed-2975-480f-ae04-6b65f3718f18">
+          <DataType>WChar</DataType>
+          <DataSize>200</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="6549e7df-c318-4382-8e5b-eed988c89db3">
+            <TableID>dbo_Dim_Paciente</TableID>
+            <ColumnID>Ocupacion_Tutor</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+  </Attributes>
+  <ddl300:ProcessingState>Unprocessed</ddl300:ProcessingState>
+</Dimension>
